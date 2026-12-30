@@ -6,6 +6,8 @@
 
 2026-12-30 工作区迁移收尾：本机工作区已由 `E:\Project\Project\easy-project` 迁至 `E:\Project\easy-project`，旧 `E:\Project\Project` 已删除；Qoder 会话数据库/目录迁移、快捷方式及运行时存储配置均已核验，思源交接副本的顶部说明和 5 个活动路径块已同步，历史段落保留旧路径。未改产品代码、真实数据、服务器、现网 unit 或部署。
 
+2026-12-30 上游对齐：按上游 `GP-ARCH-001` v2.2 重新核对 [对 GP-ARCH-001 v2.2 的确认与需求清单](../EasyProject_对GP-ARCH-001_v2.2的确认与需求清单.md)（`EP-REQ-GPARCH-001-v2.2-01`）。v2.1 §2.4 M0 已确认 home-host 为 Ubuntu 22.04.4 LTS 物理机、systemd 249、系统 unit active、`/api/health` 200、Funnel 仍开放；据此关闭 REQ-05，D-1…D-6 结论不变，其余 13 条 REQ 与 17 条风险待统筹回执（思源检索未发现回执）。本次仅文档/交接同步，未改产品代码、真实数据、服务器或现网 unit。
+
 <details>
 <summary>历史维护流水（仅追溯，不代表当前状态）</summary>
 

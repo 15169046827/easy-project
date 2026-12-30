@@ -99,7 +99,7 @@
 
 ## 接入与凭据
 
-当前Codex已配置官方新版Streamable HTTP `https://api.apifox.com/mcp`，仅引用`ApiFox_MCP_TOKEN`环境变量，版本头`X-Apifox-Api-Version: 2025-09-01`，默认prompt审批。令牌值不放配置/Git/Wolai/输出，客户端需要在账户环境变量更新后重连/必要时重启；配置不代表当前聊天已动态加载工具。
+当前Codex已配置官方新版Streamable HTTP `https://api.apifox.com/mcp`，仅引用`ApiFox_MCP_TOKEN`环境变量，版本头`X-Apifox-Api-Version: 2025-09-01`，默认prompt审批。令牌值不放配置/Git/思源文档/输出，客户端需要在账户环境变量更新后重连/必要时重启；配置不代表当前聊天已动态加载工具。
 
 仓库维护辅助脚本使用同一正式MCP协议，在内存读取进程/账户环境变量，只允许官方HTTPS且不跟随重定向；EasyProject目标ID/动态工具白名单/显式-AllowWrite保护。它不是新的MCP Server，也不开放端口、不安装依赖或缓存到C盘。需要Windows PowerShell7（pwsh）及Node22；其它环境须单独确认，不假称已跨平台验收。
 
@@ -117,7 +117,7 @@
 
 3. 先执行`./scripts/sync-apifox-api.ps1`及`./scripts/group-apifox-api.ps1`只读计划；确认范围再分别加`-Apply`。前者更新参考正文并保留分组，后者维护目录和55个通用协议接口并移动参考资料。仅更新已管理且远端摘要匹配的条目；目录/未管理同名冲突、内容手改或结果不明时停止，不盲覆盖或重试。每次写后立即保存ID并读回字段/正文SHA。
 4. 早期422已定位并解决：通用接口必须使用真实folderId，不能使用Markdown可接受的0。现已用真实根97870489及其子目录创建通用协议接口，协议为MCP stdio/Tauri IPC。接口详情承载Markdown协议说明是Apifox通用协议形式，不再是独立Markdown文档；它不提供HTTP请求调试或把本地IPC变为远程服务。
-5. 验证后同步Git、Wolai、交接资料和Apifox相关契约；不涉及API的UI小改不机械重传26文档。源SHA、二进制版本、已验/未验、远端ID及同步缺口必须可追溯。
+5. 验证后同步Git、思源文档、交接资料和Apifox相关契约；不涉及API的UI小改不机械重传26文档。源SHA、二进制版本、已验/未验、远端ID及同步缺口必须可追溯。
 
 本轮逐份读回证据、失败/未验及下一步见[APIFOX_CHECKPOINT](../APIFOX_CHECKPOINT.md)。创建了文档不等于可在Apifox通过HTTP直接调本地应用，测试只能用隔离库，不以文档维护名义写真实业务数据。
 

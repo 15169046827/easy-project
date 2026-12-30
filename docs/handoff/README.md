@@ -2,6 +2,12 @@
 
 当前唯一接手入口：[交接单](HANDOFF_READY.md)。先读该页，再按其中顺序读规则、架构和证据；以下全部为可追溯历史，不作为当前待办。
 
+最新收录（2026-12-24）：[对 GP-ARCH-001 v2.0 的确认与需求清单](../EasyProject_对GP-ARCH-001_v2.0的确认与需求清单.md) —— 服务器统筹侧输入材料，只读核对、无代码/部署变更、未提交 Git；14 条 REQ 与 17 条风险待统筹回执。
+
+最新状态（2026-12-30）：工作区已迁至 `E:\Project\easy-project`；Qoder 会话/快捷方式/运行时配置与思源交接副本路径同步完成，详见 [交接单](HANDOFF_READY.md) 与 [检查点](CHECKPOINT.md) 顶部。
+
+最新规则（2026-12-27）：所有 Wolai 文档相关要求横向平移至本地思源笔记（项目根文档 `/Ym_Li/记事/灵光一闪/EasyProject｜项目定义与路线图`，经思源 MCP 读写；交接副本《EasyProject｜新伙伴完整交接（2026-10-18）》）。历史流水中的 Wolai 仅作历史表述。
+
 <details>
 <summary>历史维护流水（仅追溯，不代表当前状态）</summary>
 
@@ -225,7 +231,7 @@
 
 ## 第一次接手：只读确认
 
-在 `E:\Project\Project\easy-project` 执行：
+在 `E:\Project\easy-project` 执行：
 
 ```powershell
 git status --short
@@ -261,10 +267,10 @@ git remote -v
 
 ## 文档维护与交接边界
 
-- 产品范围/路线图：[PROJECT_PLAN.md](../PROJECT_PLAN.md)；协作页面：[Wolai 项目定义与路线图](https://www.wolai.com/h4VsMhyWaL9UHrYLEkfnLx)。
+- 产品范围/路线图：[PROJECT_PLAN.md](../PROJECT_PLAN.md)；思源项目文档：`EasyProject｜项目定义与路线图`（`/Ym_Li/记事/灵光一闪/EasyProject｜项目定义与路线图`，经思源 MCP 读写）。
 - 本交接任务的基线、验证和同步状态：[CHECKPOINT.md](CHECKPOINT.md)。
-- Wolai完整可读副本：[新伙伴完整交接](https://www.wolai.com/uPQxFUeyxqQsGTMJSbXLN8)，初始正文快照对应仓库提交 `382e015f82d9a7c080ee22ca48fa6cae336e40d6`，后续变更按相关章节/日期化增补继续同步，1.1新增DOC-05；不得把初始快照误当成永远最新。
-- 交接资料必须随每次改动持续维护：重要里程碑及完成/暂停前核对Git、Wolai、交接资料三者；按影响更新规则/架构/当前状态/待办/验证/检查点，无影响部分记录复核即可。同步失败必须保留缺口与下一步，不能声称全部完成。此要求长期有效，详见DOC-05。
+- 思源完整交接副本：《EasyProject｜新伙伴完整交接（2026-10-18）》（位于项目根文档 `/Ym_Li/记事/灵光一闪/EasyProject｜项目定义与路线图` 下，经思源 MCP 读写），初始正文快照对应仓库提交 `382e015f82d9a7c080ee22ca48fa6cae336e40d6`，后续变更按相关章节/日期化增补继续同步，1.1新增DOC-05；不得把初始快照误当成永远最新。
+- 交接资料必须随每次改动持续维护：重要里程碑及完成/暂停前核对Git、思源文档、交接资料三者；按影响更新规则/架构/当前状态/待办/验证/检查点，无影响部分记录复核即可。同步失败必须保留缺口与下一步，不能声称全部完成。此要求长期有效，详见DOC-05。
 - 不需要为阅读交接重跑全部业务测试；真正修改业务、依赖、UI或发布配置时，按风险和发布阶段执行规定门禁。
 
 </details>

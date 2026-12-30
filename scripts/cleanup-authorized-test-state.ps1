@@ -36,7 +36,7 @@ if ($testAccount) { Remove-LocalUser -Name EasyProjectTest }
 foreach ($target in $dataTargets) {
     if (Test-Path -LiteralPath $target) { Remove-Item -LiteralPath $target -Recurse -Force }
 }
-$legacyFile = 'E:\Project\Project\easy-project\db\project_manager.db'
+$legacyFile = 'E:\Project\easy-project\db\project_manager.db'
 if (Test-Path -LiteralPath $legacyFile) {
     if ((Get-Item -LiteralPath $legacyFile).Attributes -band [IO.FileAttributes]::ReparsePoint) { throw 'Legacy database is a link.' }
     Remove-Item -LiteralPath $legacyFile -Force

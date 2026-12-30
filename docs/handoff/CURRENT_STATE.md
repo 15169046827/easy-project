@@ -1,6 +1,10 @@
 # EasyProject 交接时当前状态与待办
 
-当前状态：HANDOFF READY，源码与资料可接手，以[交接单](HANDOFF_READY.md)和[2026-11-03新鲜验收](../HANDOFF_READY_VALIDATION_2026-11-03.md)为准。源251ed21已精确Git/Wolai核验段同步；实际安装/服务器未交付、正式发布未通过，伙伴尚未确认接收；不要按下方历史待办重做。
+当前状态：HANDOFF READY，源码与资料可接手，以[交接单](HANDOFF_READY.md)和[2026-11-03新鲜验收](../HANDOFF_READY_VALIDATION_2026-11-03.md)为准。源251ed21已精确Git/思源核验段同步（Wolai 为迁移前历史）；实际安装/服务器未交付、正式发布未通过，伙伴尚未确认接收；不要按下方历史待办重做。
+
+2026-12-27文档平台规则平移：原所有 Wolai 文档相关要求已横向平移至本地思源笔记（项目根文档 `/Ym_Li/记事/灵光一闪/EasyProject｜项目定义与路线图`，经思源 MCP；交接副本《EasyProject｜新伙伴完整交接（2026-10-18）》）。仅规则/文档同步变化，未改代码、数据、部署或权限；历史流水中的 Wolai 仅作历史表述。
+
+2026-12-30 工作区迁移收尾：本机工作区已由 `E:\Project\Project\easy-project` 迁至 `E:\Project\easy-project`，旧 `E:\Project\Project` 已删除；Qoder 会话数据库/目录迁移、快捷方式及运行时存储配置均已核验，思源交接副本的顶部说明和 5 个活动路径块已同步，历史段落保留旧路径。未改产品代码、真实数据、服务器、现网 unit 或部署。
 
 <details>
 <summary>历史维护流水（仅追溯，不代表当前状态）</summary>
@@ -318,7 +322,7 @@ C盘政策源码整改复验完成：258单测（两worker）、Rust53+stdio1、
 
 | 项目                 | 已确认事实                                                                                 |
 | -------------------- | ------------------------------------------------------------------------------------------ |
-| 仓库/本机工作区      | `https://github.com/15169046827/easy-project` / `E:\Project\Project\easy-project`          |
+| 仓库/本机工作区      | `https://github.com/15169046827/easy-project` / `E:\Project\easy-project`                  |
 | 当前工作分支         | `codex/audit-release-20261006-api`，不是main                                               |
 | 交接开始HEAD         | `d6393fd8d7b1e3968a1d30fb600ac4516cb46fbb`，开工Git干净；其后的交接提交仅改文档，见git log |
 | 最新内部桌面候选     | `0c38194bff24730427cf263f34277b2b3f2cf1d8`，独立编号/换行修正也包含在此源集                |
@@ -346,7 +350,7 @@ C盘政策源码整改复验完成：258单测（两worker）、Rust53+stdio1、
 - [Draft416293740](https://github.com/15169046827/easy-project/releases/tag/untagged-418e1d25d78621174692)：`v0.1.0-internal.2`，draft+prerelease，target精确绑定0c38194；Windows x64 NSIS/MSI、Mac ARM/Intel APP归档+DMG六份齐备且独立摘要/结构/版本/架构通过。Windows为NotSigned；Mac DMG只检查容器，未挂载/实机运行。
 - 旧internal.1/Draft406330701六资产编号/大小/SHA保持不变，不能用它作为最新MCP/UI/安全候选。内部2编号已占用，下次按新编号预查，不重跑覆盖。
 - 最新有效文件目录：`src-tauri/target/audit-tools/release-39105705643-node`（E盘，ignored），不是同名不带`-node`的旧部分下载目录。六份精确摘要见验收报告，不在本文重复维护第二套表。
-- 已安装到原 `E:\Project\Project\easy-project\src-tauri\target\audit-tools\runtime-current-user\app`；NSIS SHA `49FA4D662AEA7ED342E765554C2DA6058D9C8CA2C787035F6ABBF2EC50AE7097`，已安装exe SHA `390CAF9560292F95935A9E4B8CCD257213F3FF9A0C659FD113D7C75A6A884167`（本次交接只读复核一致）。
+- 已安装到 `E:\Project\easy-project\src-tauri\target\audit-tools\runtime-current-user\app`（2026-12-28随工作区迁移）；NSIS SHA `49FA4D662AEA7ED342E765554C2DA6058D9C8CA2C787035F6ABBF2EC50AE7097`，已安装exe SHA `390CAF9560292F95935A9E4B8CCD257213F3FF9A0C659FD113D7C75A6A884167`（本次交接只读复核一致）。
 - 安装退出0，11原数据文件摘要不变；安全副本 `src-tauri/target/audit-tools/internal-2-20261018/safety-copy` 保留。不要覆盖/清理该目录或用它回滚用户后续新数据。
 - 原生基础烟测通过：状态筛选、任务旧值/取消、深浅任务页、深色浮窗5项/刷新同窗口/收起展开等。验收结束浅色仪表盘保留，测试浮窗关闭；后续用户可能已改变状态，不保证窗口现在仍处于该位置。
 - 最后一次验收只读库完整性ok、外键0，六表计数1项目/5任务/4依赖/0成员/0团队/5基线；这不是可删除数据或永远固定的fixture，本次交接未读取或修改真实业务库。
@@ -402,7 +406,7 @@ C盘政策源码整改复验完成：258单测（两worker）、Rust53+stdio1、
 - 产品/版本：[PROJECT_PLAN](../PROJECT_PLAN.md)、[RELEASING](../RELEASING.md)、[内部版2验收](../INTERNAL_RELEASE_2_ACCEPTANCE.md)。
 - 最近UI：[UI体验](../UI_EXPERIENCE_CHECKPOINT.md)、[UI交互/球](../UI_REFINEMENT_CHECKPOINT.md)、[半圆](../FLOATING_BALL_PEEK_CHECKPOINT.md)、[状态行](../DASHBOARD_STATUS_CHECKPOINT.md)、[图标](../ICON_DESIGN.md)。
 - 审计：[标准](../audit/UNIVERSAL_PROJECT_AUDIT_STANDARD.md)、[模板](../audit/AUDIT_REPORT_TEMPLATE.md)、[机器规则](../../config/audit/audit-standard.json)、[完整历史报告](../audit/EASYPROJECT_AUDIT_REPORT_2026-09-13.md)、[最新限定复审](../audit/EXCEPTION_REVIEW_2026-10-18.md)。
-- Wolai：[项目页](https://www.wolai.com/h4VsMhyWaL9UHrYLEkfnLx)，当前状态块 `28dPKMDkPpLCFu557s8exF`（追加式历史，读最新日期），统一样式子页 `jKsAeLwg89FM9GyCmifaxC`。外部文档不可用时记录未同步，不伪造成功。
+- 思源：项目根文档 `EasyProject｜项目定义与路线图`（`/Ym_Li/记事/灵光一闪/EasyProject｜项目定义与路线图`，经思源 MCP），交接副本《EasyProject｜新伙伴完整交接（2026-10-18）》。历史记录中的 Wolai 页面/状态块为迁移前历史，不再更新；外部文档不可用时记录未同步，不伪造成功。
 - 接手时不必全文读取数百行历史审计检查点；先读本页及当前任务检查点，再按问题追溯原证据。旧维护技能8月快照、旧“固定internal.1”的阶段说明、规划里尚未存在的理想目录，都不能覆盖最新实现事实。
 
 </details>

@@ -117,7 +117,7 @@ cargo test --locked
 - Application icon source, generation, and Windows validation: [`docs/ICON_DESIGN.md`](docs/ICON_DESIGN.md)
 - Draft v0.1.0 release notes: [`docs/RELEASE_NOTES_0.1.0.md`](docs/RELEASE_NOTES_0.1.0.md)
 - Example import snapshot: [`public/examples/easy-project-example.json`](public/examples/easy-project-example.json)
-- The Wolai Project page remains the collaborative source for product scope, linked feature databases, models, and milestones.
+- The SiYuan project document (`/Ym_Li/记事/灵光一闪/EasyProject｜项目定义与路线图`, accessed through the configured SiYuan MCP) remains the collaborative source for product scope, linked feature databases, models, and milestones.
 
 ## Delivery roadmap
 

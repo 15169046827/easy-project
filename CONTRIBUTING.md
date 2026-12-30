@@ -21,7 +21,7 @@ UI changes should support both Chinese and English, light and dark themes, keybo
 
 ## Always-ready handoff
 
-Every change must include an impact check and the corresponding update to `docs/handoff/`, alongside Git and Wolai documentation. Keep rules, architecture, current state, pending work, verification and checkpoints accurate at milestones and before completion or pause. Update affected Wolai handoff content with a date and source commit; do not silently leave the handoff as an obsolete snapshot. Unaffected sections need review, not gratuitous rewrites. If quota, permissions or service failure prevents synchronization, save the exact gap and next step and do not claim all three destinations are synchronized. This is a permanent delivery requirement, not a one-time handoff task.
+Every change must include an impact check and the corresponding update to `docs/handoff/`, alongside Git and the SiYuan project documentation (root document `/Ym_Li/记事/灵光一闪/EasyProject｜项目定义与路线图`, accessed through the SiYuan MCP; handoff copy `EasyProject｜新伙伴完整交接（2026-10-18）`). Keep rules, architecture, current state, pending work, verification and checkpoints accurate at milestones and before completion or pause. Update affected SiYuan handoff content with a date and source commit; do not silently leave the handoff as an obsolete snapshot. Unaffected sections need review, not gratuitous rewrites. If quota, permissions or service failure prevents synchronization, save the exact gap and next step and do not claim all three destinations are synchronized. This is a permanent delivery requirement, not a one-time handoff task.
 
 ## Long-task checkpoints and quota gate
 

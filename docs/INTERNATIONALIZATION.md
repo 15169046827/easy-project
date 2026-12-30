@@ -19,7 +19,7 @@
 
 src/__tests__/i18n/catalog.test.js检查键、插值、编译、PrimeVue覆盖、偏好及日历；ProgressEditor测试验证西语小数显示不写model。e2e/i18n.spec.js覆盖官网1280/960/375深浅、持久化、无账号请求、strict nonce，以及工作区1280/960深浅、真实日历/弹窗/取消无写入。加入语言后必须扩展注册及相应门禁，不删除失败断言。
 
-完整门禁还包括类型、lint、全量单测、生产UI、真实HTTP、构建及适用原生验证。测试中的IPC为合成数据，不能据此声明真实库或macOS已验。Git/Wolai/交接与具体安装/静态部署证据见I18N_SPANISH_CHECKPOINT.md；未实际部署的候选不能称上线。
+完整门禁还包括类型、lint、全量单测、生产UI、真实HTTP、构建及适用原生验证。测试中的IPC为合成数据，不能据此声明真实库或macOS已验。Git/思源文档/交接与具体安装/静态部署证据见I18N_SPANISH_CHECKPOINT.md；未实际部署的候选不能称上线。
 
 ## 联系邮箱
 

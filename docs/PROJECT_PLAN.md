@@ -308,7 +308,7 @@ MVP 不追求替代 Jira、Microsoft Project 等大型企业系统，也不在�
 - 导出格式包含 `schemaVersion`；当前为 v5，完整交换 Project、Task、Member、ProjectMember、TaskDependency 与 PlanBaseline，并兼容导入 v1–v5。
 - JSON 导入先校验模型关系并在事务中替换数据，失败时保持原工作区不变；SQLite 恢复仅接受应用备份目录内经过完整性校验的 `.db` 文件，并先创建安全快照。
 
-原始功能清单：[Wolai 页面](https://www.wolai.com/27YK2TtKiktYrg9ovqkTa6)。在公开页面内容可读取后，应逐项映射到 P0/P1/P2，避免功能遗漏或范围膨胀。
+原始功能清单：思源项目文档《EasyProject｜项目定义与路线图》的“四、功能设计 / 核心功能清单”（`/Ym_Li/记事/灵光一闪/EasyProject｜项目定义与路线图`）。应逐项映射到 P0/P1/P2，避免功能遗漏或范围膨胀。
 
 ## 五、技术方案
 
@@ -341,7 +341,7 @@ MVP 不追求替代 Jira、Microsoft Project 等大型企业系统，也不在�
 - `migrations`：数据库版本迁移；
 - `import_export`：文件格式和版本兼容。
 
-模型划分参考：[Wolai 页面](https://www.wolai.com/asmUaheAc1VN5b2uKnxW7h)。
+模型划分参考：思源项目文档《EasyProject｜项目定义与路线图》的“领域模型划分”及关联模型子文档（`/Ym_Li/记事/灵光一闪/EasyProject｜项目定义与路线图`）。
 
 ### 3. 前后端交互规范
 
@@ -384,7 +384,7 @@ MVP 不追求替代 Jira、Microsoft Project 等大型企业系统，也不在�
 
 依赖关系不建议继续用逗号分隔字符串存储，应独立建表，以支持完整性校验、查询和后续扩展。
 
-数据库设计参考：[Wolai 页面](https://www.wolai.com/mH3j99ZvMqoL6XKi4VtCCB)。
+数据库设计参考：思源项目文档《EasyProject｜项目定义与路线图》的“数据库设计”及表结构子文档（`/Ym_Li/记事/灵光一闪/EasyProject｜项目定义与路线图`）。
 
 ### 5. 本地数据与迁移
 
@@ -478,7 +478,7 @@ MVP 不追求替代 Jira、Microsoft Project 等大型企业系统，也不在�
 - 首批用户试用与问题收集；
 - 验收：满足成功指标且不存在阻断级缺陷。
 
-原始计划参考：[迭代计划](https://www.wolai.com/sY8tRVYFBTHBpVbUJWHthb)、[时间安排](https://www.wolai.com/acjsuErw8cjuwoCdWsq22g)。排期应在核对页面内容、开发投入和甘特图技术验证后确定，不建议在需求未收敛时承诺固定发布日期。
+原始计划参考：思源项目文档《EasyProject｜项目定义与路线图》的“里程碑与计划 / 时间安排”（`/Ym_Li/记事/灵光一闪/EasyProject｜项目定义与路线图`）。排期应在核对文档内容、开发投入和甘特图技术验证后确定，不建议在需求未收敛时承诺固定发布日期。
 
 ## 八、风险与应对
 

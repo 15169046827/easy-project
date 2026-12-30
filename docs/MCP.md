@@ -54,7 +54,7 @@ MCP客户端需支持本地stdio并允许配置可执行文件与参数。默认
 {
     "mcpServers": {
         "easyproject": {
-            "command": "E:/Project/Project/easy-project/artifacts/mcp/easyproject-mcp.exe",
+            "command": "E:/Project/easy-project/artifacts/mcp/easyproject-mcp.exe",
             "args": [
                 "--database",
                 "E:/EasyProject/data/project_manager.db",
@@ -101,7 +101,7 @@ MCP客户端需支持本地stdio并允许配置可执行文件与参数。默认
 其它设备可使用下列模板（替换数据库路径）：
 
 ```powershell
-codex mcp add easyproject -- E:/Project/Project/easy-project/artifacts/mcp/easyproject-mcp.exe --database E:/EasyProject/data/project_manager.db --allow-write --allow-delete
+codex mcp add easyproject -- E:/Project/easy-project/artifacts/mcp/easyproject-mcp.exe --database E:/EasyProject/data/project_manager.db --allow-write --allow-delete
 codex mcp get easyproject --json
 ```
 
